@@ -29,3 +29,7 @@ hs_err_pid*
 **/.gwt
 **/.checkstyle
 **/generated-sources
+.aider*
+logs/
+.commit0_scripts/
+.github/workflows/
